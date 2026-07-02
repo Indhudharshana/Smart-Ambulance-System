@@ -174,4 +174,3 @@ This project was developed for academic and educational purposes.
 
 ---
 
-### ⭐ If you found this project interesting, consider giving it a star!
